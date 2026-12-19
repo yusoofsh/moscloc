@@ -96,7 +96,7 @@ describe("AdminPanel", () => {
 		await page.getByRole("tab", { name: "Pengaturan Shalat" }).click()
 
 		await expect
-			.element(page.getByText("Konfigurasi metode perhitungan waktu shalat"))
+			.element(page.getByText(/Konfigurasi metode perhitungan waktu shalat/))
 			.toBeVisible()
 		expect(window.location.search).toBe("?tab=prayer-settings")
 	})
