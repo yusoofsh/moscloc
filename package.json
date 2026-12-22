@@ -58,7 +58,7 @@
 		"@vitest/browser-playwright": "5.1.2",
 		"@vitest/coverage-v8": "5.1.2",
 		"husky": "^9.1.7",
-		"jsdom": "^29.1.1",
+		"jsdom": "^31.3.0",
 		"lint-staged": "^17.0.8",
 		"msw": "^2.14.6",
 		"oxfmt": "^0.82.0",
